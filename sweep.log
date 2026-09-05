@@ -1,0 +1,3 @@
+### baseline-262k-q8kv
+{"config": "baseline-262k-q8kv", "params": {}, "loaded": true, "load_s": 8.76, "vram_mib": 26499, "gen_tok_s": 38.68, "gen_tok_s_all": [38.68, 38.66], "ttft_s": 0.304, "deep_prompt_tokens": 11655, "deep_gen_tok_s": 36.44, "deep_ttft_s": 7.25, "prefill_tok_s": 1606.8, "total_s": 46.1}
+### kv-f16

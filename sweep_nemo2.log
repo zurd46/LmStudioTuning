@@ -1,0 +1,9 @@
+### nemo-ctx-1m-f16-wdh
+{"config": "nemo-ctx-1m-f16-wdh", "model": "nvidia-nemotron-3.5-lightning-30b-a3b", "params": {"ctx": 1048576, "kcache": null, "vcache": null}, "loaded": true, "load_s": 11.76, "vram_mib": 31394, "gen_tok_s": 163.53, "gen_tok_s_all": [161.08, 163.53], "ttft_s": 0.044, "deep_prompt_tokens": 13551, "deep_gen_tok_s": 160.78, "deep_ttft_s": 2.16, "prefill_tok_s": 6280.5, "total_s": 31.7}
+### nemo-ctx-1m-q8-wdh
+{"config": "nemo-ctx-1m-q8-wdh", "model": "nvidia-nemotron-3.5-lightning-30b-a3b", "params": {"ctx": 1048576, "kcache": "q8_0", "vcache": "q8_0"}, "loaded": true, "load_s": 11.84, "vram_mib": 29512, "gen_tok_s": 159.63, "gen_tok_s_all": [158.28, 159.63], "ttft_s": 0.04, "deep_prompt_tokens": 13551, "deep_gen_tok_s": 150.51, "deep_ttft_s": 2.17, "prefill_tok_s": 6248.4, "total_s": 32.3}
+### nemo-ctx-1m-f16-wdh2
+{"config": "nemo-ctx-1m-f16-wdh2", "model": "nvidia-nemotron-3.5-lightning-30b-a3b", "params": {"ctx": 1048576, "kcache": null, "vcache": null}, "loaded": true, "load_s": 11.65, "vram_mib": 31386, "gen_tok_s": 172.6, "gen_tok_s_all": [163.92, 172.6], "ttft_s": 0.045, "deep_prompt_tokens": 13551, "deep_gen_tok_s": 152.52, "deep_ttft_s": 2.19, "prefill_tok_s": 6198.5, "total_s": 31.6}
+### nemo-ctx-1m-q8-wdh2
+{"config": "nemo-ctx-1m-q8-wdh2", "model": "nvidia-nemotron-3.5-lightning-30b-a3b", "params": {"ctx": 1048576, "kcache": "q8_0", "vcache": "q8_0"}, "loaded": true, "load_s": 11.59, "vram_mib": 29498, "gen_tok_s": 159.0, "gen_tok_s_all": [159.0, 157.0], "ttft_s": 0.389, "deep_prompt_tokens": 13551, "deep_gen_tok_s": 147.84, "deep_ttft_s": 2.18, "prefill_tok_s": 6214.7, "total_s": 32.3}
+SWEEP FERTIG

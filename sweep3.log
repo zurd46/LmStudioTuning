@@ -1,0 +1,9 @@
+### baseline-wdh
+{"config": "baseline-wdh", "params": {}, "loaded": true, "load_s": 9.22, "vram_mib": 26276, "gen_tok_s": 37.45, "gen_tok_s_all": [37.45, 37.43], "ttft_s": 0.309, "deep_prompt_tokens": 11655, "deep_gen_tok_s": 35.82, "deep_ttft_s": 7.34, "prefill_tok_s": 1587.9, "total_s": 54.6}
+### mtp-on-draft2-wdh
+{"config": "mtp-on-draft2-wdh", "params": {"mtp": true, "draft_max": 2}, "loaded": true, "load_s": 10.58, "vram_mib": 28297, "gen_tok_s": 40.18, "gen_tok_s_all": [40.18, 39.81], "ttft_s": 0.348, "deep_prompt_tokens": 11655, "deep_gen_tok_s": 36.32, "deep_ttft_s": 7.85, "prefill_tok_s": 1484.6, "total_s": 48.1}
+### baseline-wdh2
+{"config": "baseline-wdh2", "params": {}, "loaded": true, "load_s": 8.98, "vram_mib": 26385, "gen_tok_s": 38.95, "gen_tok_s_all": [38.45, 38.95], "ttft_s": 0.133, "deep_prompt_tokens": 11655, "deep_gen_tok_s": 36.73, "deep_ttft_s": 7.21, "prefill_tok_s": 1617.3, "total_s": 46.6}
+### mtp-on-draft2-wdh2
+{"config": "mtp-on-draft2-wdh2", "params": {"mtp": true, "draft_max": 2}, "loaded": true, "load_s": 9.72, "vram_mib": 28331, "gen_tok_s": 39.93, "gen_tok_s_all": [39.67, 39.93], "ttft_s": 0.142, "deep_prompt_tokens": 11655, "deep_gen_tok_s": 36.0, "deep_ttft_s": 7.88, "prefill_tok_s": 1479.8, "total_s": 47.3}
+SWEEP FERTIG

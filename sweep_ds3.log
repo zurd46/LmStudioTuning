@@ -1,0 +1,26 @@
+Modell: deepseek-v4-flash-0731
+Draft:  deepseek-v4-flash-0731-dspark
+Config: C:\Users\zurdw119\.cache\lm-studio\.internal\user-concrete-model-default-config\unsloth\DeepSeek-V4-Flash-0731-GGUF\DeepSeek-V4-Flash-0731-UD-Q2_K_XL-00001-of-00003.gguf.json
+
+### ds-mmap-off
+{"config": "ds-mmap-off", "model": "deepseek-v4-flash-0731", "params": {"ctx": 4096, "mmap": false}, "cli": [], "loaded": false, "load_s": 63.1, "error": "[?25l\nLoading deepseek-v4-flash-0731 91% \u283c\u001b[?25l\nLoading deepseek-v4-flash-0731 91% \u2834\u001b[?25l\nLoading deepseek-v4-flash-0731 91% \u2826\u001b[?25l\nLoading deepseek-v4-flash-0731 91% \u2826\u001b[?25l\nLoading deepseek-v4-flash-0731 91% \u2827\u001b[?25l\nLoading deepseek-v4-flash-0731 91% \u2827\u001b[?25l\nLoading deepseek-v4-flash-0731 91% \u2807", "total_s": 68.4}
+### ds-keep-in-mem
+Traceback (most recent call last):
+  File "C:\Users\zurdw119\Desktop\LmStudioTuning\sweep_deepseek.py", line 248, in <module>
+    ok, secs, tail = load(cli=cli)
+                     ^^^^^^^^^^^^^
+  File "C:\Users\zurdw119\Desktop\LmStudioTuning\sweep_deepseek.py", line 144, in load
+    rc, out = sh(args, timeout)
+              ^^^^^^^^^^^^^^^^^
+  File "C:\Users\zurdw119\Desktop\LmStudioTuning\sweep_deepseek.py", line 35, in sh
+    p = subprocess.run(args, capture_output=True, text=True, timeout=timeout)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [WinError 1359] Interner Fehler

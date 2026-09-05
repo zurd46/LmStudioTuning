@@ -1,0 +1,11 @@
+Modell: deepseek-v4-flash-0731
+Draft:  deepseek-v4-flash-0731-dspark
+Config: C:\Users\zurdw119\.cache\lm-studio\.internal\user-concrete-model-default-config\unsloth\DeepSeek-V4-Flash-0731-GGUF\DeepSeek-V4-Flash-0731-UD-Q2_K_XL-00001-of-00003.gguf.json
+
+### ds-mmap-off
+{"config": "ds-mmap-off", "model": "deepseek-v4-flash-0731", "params": {"ctx": 4096, "mmap": false}, "cli": [], "loaded": false, "load_s": 208.2, "error": "seek-v4-flash-0731 97% \u280b\u001b[?25l\nLoading deepseek-v4-flash-0731 97% \u280b\u001b[?25l\nLoading deepseek-v4-flash-0731 97% \u2819\u001b[?25l\nLoading deepseek-v4-flash-0731 97% \u2819\n\u001b[K\u001b[?25hError: Engine protocol runtime llama-server for Vt7KKYGUTFsN3T6hWRfCWg0x exited before becoming healthy. exitCode=3221226505, signal=null", "total_s": 213.5}
+### ds-keep-in-mem
+{"config": "ds-keep-in-mem", "model": "deepseek-v4-flash-0731", "params": {"ctx": 4096, "keep_in_mem": true}, "cli": [], "loaded": true, "load_s": 60.6, "vram_mib": 2122, "ram_free_gb": 26.2, "warmup_tok_s": 2.75, "gen_tok_s": 2.84, "gen_tok_s_all": [2.64, 2.84], "ttft_s": 0.628, "completion_tokens": 64, "deep_prompt_tokens": 1884, "deep_gen_tok_s": 2.86, "deep_ttft_s": 30.02, "prefill_tok_s": 62.8, "vram_mib_after": 2238, "total_s": 191.1}
+### ds-gpu-off
+{"config": "ds-gpu-off", "model": "deepseek-v4-flash-0731", "params": {"ctx": 4096}, "cli": ["--gpu", "off"], "loaded": true, "load_s": 54.4, "vram_mib": 2155, "ram_free_gb": 27.2, "bench_error": "HTTPError: HTTP Error 400: Bad Request", "vram_mib_after": 690, "total_s": 110.4}
+SWEEP FERTIG

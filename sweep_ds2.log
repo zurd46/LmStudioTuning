@@ -1,0 +1,11 @@
+Modell: deepseek-v4-flash-0731@q2_k_xl
+Draft:  deepseek-v4-flash-0731@q8_0
+Config: C:\Users\zurdw119\.cache\lm-studio\.internal\user-concrete-model-default-config\unsloth\DeepSeek-V4-Flash-0731-GGUF\DeepSeek-V4-Flash-0731-UD-Q2_K_XL-00001-of-00003.gguf.json
+
+### ds-mmap-off
+{"config": "ds-mmap-off", "model": "deepseek-v4-flash-0731@q2_k_xl", "params": {"ctx": 4096, "mmap": false}, "cli": [], "loaded": false, "load_s": 0.4, "error": "Model not found\n\nNo model found that matches model key \"deepseek-v4-flash-0731@q2_k_xl\".\n\nTo see a list of all downloaded models, run:\n\n    lms ls\n\nTo select a model interactively, remove the --yes flag:\n\n    lms load", "total_s": 5.7}
+### ds-keep-in-mem
+{"config": "ds-keep-in-mem", "model": "deepseek-v4-flash-0731@q2_k_xl", "params": {"ctx": 4096, "keep_in_mem": true}, "cli": [], "loaded": false, "load_s": 0.3, "error": "Model not found\n\nNo model found that matches model key \"deepseek-v4-flash-0731@q2_k_xl\".\n\nTo see a list of all downloaded models, run:\n\n    lms ls\n\nTo select a model interactively, remove the --yes flag:\n\n    lms load", "total_s": 5.7}
+### ds-gpu-off
+{"config": "ds-gpu-off", "model": "deepseek-v4-flash-0731@q2_k_xl", "params": {"ctx": 4096}, "cli": ["--gpu", "off"], "loaded": false, "load_s": 0.3, "error": "Model not found\n\nNo model found that matches model key \"deepseek-v4-flash-0731@q2_k_xl\".\n\nTo see a list of all downloaded models, run:\n\n    lms ls\n\nTo select a model interactively, remove the --yes flag:\n\n    lms load", "total_s": 5.7}
+SWEEP FERTIG

@@ -1,0 +1,23 @@
+### kv-q8-flash-on
+{"config": "kv-q8-flash-on", "params": {"flash": true}, "loaded": true, "load_s": 8.96, "vram_mib": 26248, "gen_tok_s": 38.23, "gen_tok_s_all": [38.03, 38.23], "ttft_s": 0.137, "deep_prompt_tokens": 11655, "deep_gen_tok_s": 36.23, "deep_ttft_s": 7.24, "prefill_tok_s": 1610.3, "total_s": 46.6}
+### kv-q8-flash-off
+{"config": "kv-q8-flash-off", "params": {"flash": false}, "loaded": false, "load_s": null, "error": "\u001b[?25l\nLoading qwen3.8-27b-q4km 0% \u280b\n\u001b[K\u001b[?25hError: V Cache Quantization requires flash attention to be enabled. Please enable flash attention or set V Cache Quantization Type to f16.", "total_s": 4.5}
+### evalbatch-512
+{"config": "evalbatch-512", "params": {"eval_batch": 512}, "loaded": true, "load_s": 8.97, "vram_mib": 26278, "gen_tok_s": 38.07, "gen_tok_s_all": [38.07, 37.58], "ttft_s": 0.297, "deep_prompt_tokens": 11655, "deep_gen_tok_s": 35.82, "deep_ttft_s": 7.36, "prefill_tok_s": 1583.3, "total_s": 44.9}
+### evalbatch-2048
+{"config": "evalbatch-2048", "params": {"eval_batch": 2048}, "loaded": true, "load_s": 9.01, "vram_mib": 26282, "gen_tok_s": 38.36, "gen_tok_s_all": [38.36, 38.16], "ttft_s": 0.293, "deep_prompt_tokens": 11655, "deep_gen_tok_s": 36.45, "deep_ttft_s": 7.29, "prefill_tok_s": 1599.6, "total_s": 46.4}
+### evalbatch-4096
+{"config": "evalbatch-4096", "params": {"eval_batch": 4096}, "loaded": true, "load_s": 9.04, "vram_mib": 26314, "gen_tok_s": 38.33, "gen_tok_s_all": [38.32, 38.33], "ttft_s": 0.14, "deep_prompt_tokens": 11655, "deep_gen_tok_s": 36.63, "deep_ttft_s": 7.24, "prefill_tok_s": 1608.8, "total_s": 46.8}
+### mtp-on-draft2
+{"config": "mtp-on-draft2", "params": {"mtp": true, "draft_max": 2}, "loaded": true, "load_s": 9.79, "vram_mib": 28201, "gen_tok_s": 39.99, "gen_tok_s_all": [39.86, 39.99], "ttft_s": 0.145, "deep_prompt_tokens": 11655, "deep_gen_tok_s": 36.25, "deep_ttft_s": 7.91, "prefill_tok_s": 1472.9, "total_s": 47.4}
+### mtp-on-draft4
+{"config": "mtp-on-draft4", "params": {"mtp": true, "draft_max": 4}, "loaded": true, "load_s": 9.72, "vram_mib": 28499, "gen_tok_s": 38.16, "gen_tok_s_all": [38.16, 37.95], "ttft_s": 0.366, "deep_prompt_tokens": 11655, "deep_gen_tok_s": 36.5, "deep_ttft_s": 7.9, "prefill_tok_s": 1475.1, "total_s": 48.0}
+### mtp-on-draft6-prob0.6
+{"config": "mtp-on-draft6-prob0.6", "params": {"mtp": true, "draft_max": 6, "draft_prob": 0.6}, "loaded": true, "load_s": 9.77, "vram_mib": 28797, "gen_tok_s": 36.95, "gen_tok_s_all": [36.95, 36.17], "ttft_s": 0.347, "deep_prompt_tokens": 11655, "deep_gen_tok_s": 31.31, "deep_ttft_s": 7.95, "prefill_tok_s": 1465.6, "total_s": 49.4}
+### parallel-2
+{"config": "parallel-2", "params": {"parallel": 2}, "loaded": true, "load_s": 9.21, "vram_mib": 26435, "gen_tok_s": 37.79, "gen_tok_s_all": [37.56, 37.79], "ttft_s": 0.136, "deep_prompt_tokens": 11655, "deep_gen_tok_s": 35.65, "deep_ttft_s": 7.43, "prefill_tok_s": 1569.6, "total_s": 47.3}
+### mmap-off-keepinmem
+{"config": "mmap-off-keepinmem", "params": {"mmap": false, "keep_in_mem": true}, "loaded": true, "load_s": 5.31, "vram_mib": 26301, "gen_tok_s": 36.88, "gen_tok_s_all": [36.88, 35.9], "ttft_s": 0.295, "deep_prompt_tokens": 11655, "deep_gen_tok_s": 34.29, "deep_ttft_s": 7.65, "prefill_tok_s": 1523.5, "total_s": 44.1}
+### ctx-32k-referenz
+{"config": "ctx-32k-referenz", "params": {"ctx": 32768}, "loaded": true, "load_s": 8.89, "vram_mib": 17569, "gen_tok_s": 37.62, "gen_tok_s_all": [37.62, 37.51], "ttft_s": 0.276, "deep_prompt_tokens": 11655, "deep_gen_tok_s": 35.89, "deep_ttft_s": 7.4, "prefill_tok_s": 1575.4, "total_s": 45.4}
+SWEEP FERTIG
