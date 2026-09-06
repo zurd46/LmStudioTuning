@@ -43,6 +43,12 @@ services:
       # Das Modell bringt ein FP8-KV-Cache-Schema mit (kv_cache_scheme in
       # config.json) - halbiert den KV-Cache gegenueber bf16.
       - --kv-cache-dtype=fp8
+      # Thinking-Mode ist bei Qwen3.8 default an. Ohne Parser landet der
+      # Denkprozess samt </think> im normalen "content".
+      - --reasoning-parser=qwen3
+      # Tool-Calls als strukturiertes tool_calls-Feld statt als Rohtext.
+      - --enable-auto-tool-choice
+      - --tool-call-parser=qwen3_xml
 
     healthcheck:
       test: ["CMD-SHELL", "curl -sf http://localhost:8000/health || exit 1"]

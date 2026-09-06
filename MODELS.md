@@ -3,16 +3,16 @@
 Abgefragt am 2026-08-20 von `https://lokalai.ngrok.dev` (LM Studio).
 Quellen: `GET /v1/models` (OpenAI-kompatibel) und `GET /api/v0/models` (LM Studio REST API, liefert Details).
 
-**13 Modelle**: 11 Text-/Vision-Modelle, 2 Embedding-Modelle. Aktuell geladen ist
-`qwen3.8-flash-next` (getunt, siehe [TUNING-FLASH-NEXT.md](TUNING-FLASH-NEXT.md)).
-
-Stand 2026-09-04 ergänzt: `qwen3.8-flash-next` und `deepseek-v4-flash-0731`.
+Stand 2026-09-05 ergänzt: `glm-4.7-flash-q4km` (getunt, siehe
+[TUNING-GLM.md](TUNING-GLM.md)). Stand 2026-09-04 ergänzt: `qwen3.8-flash-next`
+und `deepseek-v4-flash-0731`.
 
 ## Chat- / Completion-Modelle
 
 | Model-ID | Typ | Publisher | Architektur | Quant | Max. Kontext | Tools | Status |
 |---|---|---|---|---|---|---|---|
-| `qwen3.8-flash-next` | vlm | lmstudio-community | qwen4exp | Q4_K_M | 262 144 | ✅ | **geladen, getunt** |
+| `glm-4.7-flash-q4km` | llm | tuning | deepseek2 | Q4_K_M | 202 752 | ✅ | **getunt, 134–138 tok/s** |
+| `qwen3.8-flash-next` | vlm | lmstudio-community | qwen4exp | Q4_K_M | 262 144 | ✅ | getunt |
 | `deepseek-v4-flash-0731` | llm | unsloth | deepseek4 | UD-Q2_K_XL | – | ✅ | not-loaded |
 | `qwen3.8-27b-q4km` | vlm | tuning | qwen35 | Q4_K_M | 262 144 | ✅ | getunt |
 | `qwen/qwen3.8-27b` | vlm | qwen | qwen35 | Q6_K, Q4_K_M | 262 144 | ✅ | not-loaded |
@@ -43,8 +43,9 @@ Stand 2026-09-04 ergänzt: `qwen3.8-flash-next` und `deepseek-v4-flash-0731`.
 
 | Zweck | Empfehlung |
 |---|---|
+| **Schnellster Allrounder** | `glm-4.7-flash-q4km` — 30B-A3B MoE, **134–138 tok/s bei vollen 202 752 Token** Kontext, 28,9 GiB VRAM |
 | Höchste Fähigkeit, Geschwindigkeit zweitrangig | `qwen3.8-flash-next` — 512x56B MoE, getunt auf **17,2 tok/s** (Auslieferungszustand 5,5) |
-| Allrounder, sofort verfügbar | `qwen3.8-27b-q4km` — getunte Q4_K_M mit 262k Kontext und MTP, ~40 tok/s |
+| Allrounder mit Bild-Input | `qwen3.8-27b-q4km` — getunte Q4_K_M mit 262k Kontext und MTP, ~40 tok/s |
 | Gleiches Modell in höchster Qualität | `qwen/qwen3.8-27b` als Q6_K — aber nur ~21 tok/s und 21.8 GiB VRAM |
 | Coding | `qwen3-coder-30b-a3b-instruct` (Q6_K, Tool-Use) bzw. `north-mini-code-1.0` für sehr lange Kontexte (500k) |
 | Agenten / Tool-Chains | `qwen-agentworld-35b-a3b` oder `nvidia-nemotron-3.5-lightning-30b-a3b` |
@@ -55,7 +56,27 @@ Stand 2026-09-04 ergänzt: `qwen3.8-flash-next` und `deepseek-v4-flash-0731`.
 
 ## Quant-Varianten
 
-Von `qwen/qwen3.8-27b` liegen lokal **zwei Quantisierungen** vor:
+### GLM-4.7-Flash: Q4_K_M statt Q6_K
+
+Bei diesem Modell ist die Quantisierung **kein Qualitäts-, sondern ein
+Kontextthema**. Q6_K (22,9 GiB) und ein f16-KV-Cache für 202 752 Token
+(10,9 GiB) passen zusammen nicht in die 32,6 GB der Karte; der Durchsatz bricht
+dann von ~130 auf **24 tok/s** ein. Q4_K_M (16,9 GiB) schafft genau den
+fehlenden Platz.
+
+| Quant | Größe | voller Kontext | tok/s |
+|---|---|---|---|
+| **Q4_K_M** | 16,9 GiB | ✅ 202 752 | **134–138** — gesetzt |
+| Q6_K | 22,9 GiB | ❌ über der VRAM-Klippe | 24 (bzw. 131 bei nur 32k) |
+
+Q6_K ist deshalb aus dem Index genommen. Die Dateien liegen unberührt unter
+`C:\llmmodelle-nvme\lmstudio-community\GLM-4.7-Flash-GGUF\` und
+`D:\_ungenutzt\GLM-4.7-Flash-GGUF-unsloth\` (zusammen 47,6 GB). Begründung und
+Messwerte in [TUNING-GLM.md](TUNING-GLM.md).
+
+### qwen/qwen3.8-27b
+
+Davon liegen lokal **zwei Quantisierungen** vor:
 
 | Quant | Größenordnung | Wann |
 |---|---|---|
